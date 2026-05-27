@@ -1,0 +1,80 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+   
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.headingw{
+    height: 60px;
+}
+.headingw p{
+    font-size: 24px;
+    color: #0077ff;
+    font-weight: bold;
+}
+.main{
+    width: 350px;
+    margin: 80px auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.2);
+}
+
+.main h1{
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.InputCity{
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #4facfe;
+    border-radius: 8px;
+    outline: none;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.InputCity:focus{
+    border-color: #0077ff;
+}
+
+.getWeather{
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background-color: #0077ff;
+    color: white;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.getWeather:hover{
+    background-color: #005ad6;
+}
+
+.weatherData{
+    margin-top: 25px;
+    background-color: #f5f5f5;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.weatherData p{
+    margin: 10px 0;
+    font-size: 18px;
+    color: #333;
+}
+
+.weatherData strong{
+    color: #0077ff;
+}
